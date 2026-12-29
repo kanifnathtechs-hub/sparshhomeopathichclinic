@@ -1,0 +1,21 @@
+
+RewriteEngine On
+
+# Redirect the retired migraine URL to the live canonical treatment page
+RewriteRule ^migraine-clinic-hadapsar-pune/?$ https://sparshhomeopathic.com/migraine-doctor-hadapsar-pune [R=301,L,NC]
+
+# 1. Force HTTPS and remove WWW
+RewriteCond %{HTTP_HOST} ^www\.sparshhomeopathic\.com$ [NC,OR]
+RewriteCond %{HTTPS} !=on
+RewriteRule ^ https://sparshhomeopathic.com%{REQUEST_URI} [R=301,L]
+
+# 2. Redirect .html URLs to clean URLs
+RewriteCond %{THE_REQUEST} \s/+(.+?)\.html[\s?] [NC]
+RewriteRule ^(.+)\.html$ https://sparshhomeopathic.com/$1 [R=301,L,NC]
+
+# 3. Internally load .html files without extension
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME}.html -f
+RewriteRule ^(.+?)/?$ $1.html [L]
+
+# 4. WordPress rules (if applicable)

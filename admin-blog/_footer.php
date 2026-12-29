@@ -1,0 +1,1 @@
+</div></main><footer class="admin-footer"><span>&copy; <?=date('Y')?> Sparsh Homoeopathic Clinic</span><span>Secure Blog Management</span></footer></div></div><div class="admin-mobile-overlay" onclick="document.body.classList.remove('admin-menu-open')"></div><script src="<?=e(blog_url('blog-assets/admin-editor.js'))?>"></script></body></html>

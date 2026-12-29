@@ -1,0 +1,17 @@
+.dynamic-post-content .dynamic-inline-image {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: 620px;
+    margin: 30px auto;
+    border-radius: 20px;
+    object-fit: cover;
+    box-shadow: 0 16px 42px rgba(7, 59, 98, 0.12);
+}
+
+@media (max-width: 767px) {
+    .dynamic-post-content .dynamic-inline-image {
+        margin: 22px auto;
+        border-radius: 14px;
+    }
+}

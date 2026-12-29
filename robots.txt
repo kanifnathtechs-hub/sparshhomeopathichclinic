@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+Disallow: /admin-blog/
+Disallow: /config/
+Disallow: /includes/
+
+Sitemap: https://sparshhomeopathic.com/sitemap.xml
